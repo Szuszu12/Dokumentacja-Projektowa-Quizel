@@ -23,5 +23,4 @@ Opracowane modele i diagramy obejmują pełen cykl projektowania systemu:
 
 ## Wykorzystane narzędzia i standardy
 * **Język modelowania:** UML
-* **Narzędzia analityczne:** draw.io
-* **Kluczowe kompetencje:** Inżynieria wymagań, Analiza systemowa, Projektowanie baz danych, Architektura oprogramowania
+* **Narzędzia modelowania:** draw.io
